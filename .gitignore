@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.*
+!.env.example
+# dependencies
+node_modules/
+# uploads made while testing locally
+backend/uploads/*
+!backend/uploads/.gitkeep
+# logs / OS / editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+*.zip

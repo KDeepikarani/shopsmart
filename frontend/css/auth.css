@@ -1,0 +1,9 @@
+/* Login / signup / reset pages */
+.auth-wrap { min-height: calc(100vh - 150px); display: flex; align-items: center; padding: 30px 0; }
+.auth-card { background: #fff; border-radius: 20px; box-shadow: var(--shadow-lg); overflow: hidden; display: flex; max-width: 940px; margin: 0 auto; width: 100%; }
+.auth-side { background: linear-gradient(150deg, var(--primary), var(--secondary)); color: #fff; padding: 44px 36px; flex: 0 0 42%; display: flex; flex-direction: column; justify-content: center; }
+.auth-side h2 { font-weight: 800; } .auth-side ul { list-style: none; padding: 0; margin-top: 22px; } .auth-side li { margin-bottom: 12px; display: flex; gap: 10px; align-items: center; } .auth-side li i { color: var(--accent); font-size: 1.2rem; }
+.auth-form { padding: 40px 38px; flex: 1; }
+.auth-form h3 { font-weight: 800; margin-bottom: 4px; }
+.admin-auth { background: var(--secondary); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.admin-auth .box { background: #fff; border-radius: 18px; padding: 38px; width: 100%; max-width: 430px; box-shadow: 0 20px 60px rgba(0,0,0,.4); }

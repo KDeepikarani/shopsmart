@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ShopSmart - a full-stack e-commerce store">
+<title>My Profile | ShopSmart</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%8D%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="/css/style.css" rel="stylesheet">
+<link href="/css/components.css" rel="stylesheet">
+<link href="/css/responsive.css" rel="stylesheet">
+</head>
+<body data-page="profile">
+<div id="site-navbar"></div>
+<main class="container py-4">
+<div class="row g-4"><div class="col-lg-3"><div class="card-box text-center mb-3"><div class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fs-1 fw-bold mb-2" style="width:80px;height:80px" id="pAvatar">U</div><h5 class="mb-0" id="pName"></h5><div class="small text-muted" id="pEmail"></div></div>
+<div class="card-box p-2"><div class="nav flex-column nav-pills" role="tablist"><button class="nav-link text-start active" data-bs-toggle="pill" data-bs-target="#tabProfile"><i class="bi bi-person me-2"></i>Profile</button><button class="nav-link text-start" data-bs-toggle="pill" data-bs-target="#tabAddresses"><i class="bi bi-geo-alt me-2"></i>Addresses</button><button class="nav-link text-start" data-bs-toggle="pill" data-bs-target="#tabOrdersPane" data-load="orders"><i class="bi bi-box-seam me-2"></i>Order history</button><button class="nav-link text-start" data-bs-toggle="pill" data-bs-target="#tabPaymentsPane" data-load="payments"><i class="bi bi-credit-card me-2"></i>Payment history</button><button class="nav-link text-start" data-bs-toggle="pill" data-bs-target="#tabNotifPane" data-load="notifications"><i class="bi bi-bell me-2"></i>Notifications</button><button class="nav-link text-start" data-bs-toggle="pill" data-bs-target="#tabSecurity"><i class="bi bi-shield-lock me-2"></i>Change password</button><button class="nav-link text-start text-danger" id="logoutBtn2"><i class="bi bi-box-arrow-right me-2"></i>Logout</button></div></div></div>
+<div class="col-lg-9"><div class="tab-content"><div class="tab-pane fade show active" id="tabProfile"><div class="card-box"><h5 class="mb-3">Personal information</h5><form id="profileForm" novalidate><div class="row"><div class="col-md-6"><div class="mb-3"><label class="form-label" for="f_name">Full name</label><input class="form-control" id="f_name" name="name" type="text" placeholder="" ><div class="invalid-feedback" data-for="name"></div></div></div><div class="col-md-6"><div class="mb-3"><label class="form-label" for="f_email">Email address (cannot be changed)</label><input class="form-control" id="f_email" name="email" type="email" placeholder="" readonly><div class="invalid-feedback" data-for="email"></div></div></div><div class="col-md-6"><div class="mb-3"><label class="form-label" for="f_mobile">Mobile number</label><input class="form-control" id="f_mobile" name="mobile" type="tel" placeholder="" maxlength="10"><div class="invalid-feedback" data-for="mobile"></div></div></div><div class="col-md-6 mb-3"><label class="form-label">Member since</label><div class="form-control bg-light" id="pSince"></div></div></div><button class="btn btn-primary" type="submit">Save changes</button></form></div></div>
+<div class="tab-pane fade" id="tabAddresses"><div class="card-box"><div class="d-flex justify-content-between align-items-center mb-3"><h5 class="mb-0">Saved addresses</h5><button class="btn btn-primary btn-sm" id="addAddrBtn"><i class="bi bi-plus-lg"></i> Add address</button></div><div id="addrList"></div></div></div>
+<div class="tab-pane fade" id="tabOrdersPane"><div class="card-box"><h5 class="mb-3">Recent orders</h5><div id="tabOrders"></div></div></div><div class="tab-pane fade" id="tabPaymentsPane"><div class="card-box"><h5 class="mb-3">Payment history</h5><div id="tabPayments"></div></div></div><div class="tab-pane fade" id="tabNotifPane"><div class="card-box"><h5 class="mb-3">Notifications</h5><div id="tabNotifications"></div></div></div>
+<div class="tab-pane fade" id="tabSecurity"><div class="card-box"><h5 class="mb-3">Change password</h5><form id="pwForm" novalidate style="max-width:460px"><div class="mb-3"><label class="form-label" for="f_currentPassword">Current password</label><div class="pw-wrap"><input class="form-control" id="f_currentPassword" name="currentPassword" type="password" placeholder="" autocomplete="current-password"><button type="button" class="toggle-pw" data-action="toggle-pw" aria-label="Show or hide password"><i class="bi bi-eye"></i></button></div><div class="invalid-feedback d-block" data-for="currentPassword"></div></div><div class="mb-3"><label class="form-label" for="f_newPassword">New password</label><div class="pw-wrap"><input class="form-control" id="f_newPassword" name="newPassword" type="password" placeholder="" autocomplete="new-password"><button type="button" class="toggle-pw" data-action="toggle-pw" aria-label="Show or hide password"><i class="bi bi-eye"></i></button></div><div class="invalid-feedback d-block" data-for="newPassword"></div></div><div class="mb-3"><label class="form-label" for="f_confirmPassword">Confirm new password</label><div class="pw-wrap"><input class="form-control" id="f_confirmPassword" name="confirmPassword" type="password" placeholder="" autocomplete="new-password"><button type="button" class="toggle-pw" data-action="toggle-pw" aria-label="Show or hide password"><i class="bi bi-eye"></i></button></div><div class="invalid-feedback d-block" data-for="confirmPassword"></div></div><button class="btn btn-primary" type="submit">Update password</button></form></div></div></div></div></div>
+</main>
+<div id="site-footer"></div>
+<div id="toast-root" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/config.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/storage.js"></script>
+<script src="/js/ui.js"></script>
+<script src="/js/auth.js"></script>
+<script src="/js/navbar.js"></script>
+<script src="/js/cart.js"></script>
+<script src="/js/wishlist.js"></script>
+<script src="/js/addresses.js"></script>
+<script src="/js/profile.js"></script>
+</body>
+</html>
